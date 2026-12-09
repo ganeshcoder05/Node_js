@@ -21,7 +21,6 @@ function signData(data) {
   const sign = crypto.createSign("SHA256");
   sign.update(data);
   sign.end();
-
   return sign.sign(privateKey, "hex");
 }
 
